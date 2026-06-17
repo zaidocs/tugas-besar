@@ -1,0 +1,412 @@
+.tracking-container {
+  min-height: 100vh;
+  width: 100%;
+  background: #f5faf8;
+  font-family: sans-serif;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.tracking-nav {
+  background: #1a8a6a;
+  width: 100%;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.nav-inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: #fff;
+  padding: 2px;
+}
+
+.nav-brand {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #0f6e56;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.user-name {
+  color: #fff;
+  font-size: 13px;
+}
+
+.home-link {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 5px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.hero-section {
+  background: #1a8a6a;
+  width: 100%;
+  padding: 24px 32px 40px;
+  text-align: center;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.hero-title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.search-form {
+  display: flex;
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #0f6e56;
+}
+
+.search-input {
+  flex: 1;
+  padding: 11px 14px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #333;
+  background: transparent;
+}
+
+.search-button {
+  background: #1a8a6a;
+  color: #fff;
+  border: none;
+  padding: 0 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.search-button:disabled {
+  background: #a8dcc8;
+  cursor: not-allowed;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.content-inner {
+  max-width: 640px;
+  margin: -16px auto 0;
+  padding: 0 24px 48px;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+}
+
+.error-card {
+  background: #fff;
+  border: 1px solid #f5c6c6;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 8px;
+}
+
+.error-icon {
+  font-size: 24px;
+}
+
+.error-title {
+  font-weight: 500;
+  color: #c0392b;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.error-text {
+  font-size: 12px;
+  color: #999;
+}
+
+.result-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #d4ede4;
+  padding: 20px;
+  margin-top: 8px;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.label-small {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.tracking-code {
+  font-size: 20px;
+  font-weight: 500;
+  color: #1a8a6a;
+  letter-spacing: 1px;
+}
+
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.progress-step {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.progress-line {
+  flex: 1;
+  height: 3px;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.progress-label-text {
+  font-size: 10px;
+  color: #999;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.detail-item {
+  background: #f5faf8;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.detail-label {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 3px;
+}
+
+.detail-value {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+.content-box {
+  background: #f5faf8;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.response-section {
+  border-top: 1px solid #eef6f2;
+  padding-top: 14px;
+}
+
+.response-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0f6e56;
+  margin-bottom: 10px;
+}
+
+.response-card {
+  background: #e8f7f1;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.response-text {
+  font-size: 13px;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.response-date {
+  font-size: 11px;
+  color: #999;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #d4ede4;
+  margin-top: 8px;
+}
+
+.empty-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.empty-title {
+  font-size: 14px;
+  color: #0f6e56;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.empty-sub {
+  font-size: 12px;
+  color: #999;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f6e56;
+  margin-bottom: 14px;
+}
+
+.my-reports-section {
+  margin-top: 8px;
+}
+
+.my-reports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.my-report-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #d4ede4;
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.my-report-item:hover {
+  border-color: #1a8a6a;
+  background: #f5faf8;
+}
+
+.my-report-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.my-report-category {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.my-report-meta {
+  font-size: 11px;
+  color: #999;
+}
+
+.my-report-status {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 16px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.footer {
+  background: #0f6e56;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  padding: 20px 32px;
+  font-size: 12px;
+  line-height: 1.8;
+  flex-shrink: 0;
+}
